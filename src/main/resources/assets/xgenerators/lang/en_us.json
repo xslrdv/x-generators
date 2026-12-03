@@ -1,0 +1,12 @@
+{
+  "itemGroup.xgenerators": "X Generators",
+  
+  "block.xgenerators.heat_generator": "Heat Generator",
+  "container.xgenerators.heat_generator": "Heat Generator",
+  "gui.xgenerators.heat_generator.temperature": "Temperature",
+  "gui.xgenerators.heat_generator.empty": "Empty",
+  "gui.xgenerators.heat_generator.energy": "Energy",
+  "tooltip.xgenerators.heat_generator": "Generates FE from adjacent heat blocks and internal fluid storage.",
+  "tooltip.xgenerators.heat_generator.stored_energy": "Energy: %s / %s FE",
+  "tooltip.xgenerators.heat_generator.stored_fluid": "%s: %s / %s mB"
+}

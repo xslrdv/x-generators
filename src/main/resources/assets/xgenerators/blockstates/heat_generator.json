@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "xgenerators:block/heat_generator"
+    },
+    "facing=east": {
+      "model": "xgenerators:block/heat_generator",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "xgenerators:block/heat_generator",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "xgenerators:block/heat_generator",
+      "y": 270
+    }
+  }
+}
