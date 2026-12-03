@@ -24,6 +24,14 @@ A vanilla-friendly **Minecraft** mod for **NeoForge** that adds a variety of ind
 
 ---
 
+## 🧩 Recommended Companion Mods
+
+While **X Generators** works completely standalone, pairing it with my other vanilla-friendly mods gives you full infrastructure for fuel automation, power transfer, and energy storage[cite: 1]:
+
+- **📦 [X Storage & Transporters](https://github.com/xslrdv/x-storage-and-transporters)** - Provides dedicated containers and tanks for supplying lava to your generators, energy storage blocks to buffer excess power, and transporters to pipe lava in and route Forge Energy (FE) both into and out of your machines.
+
+---
+
 ## 🚧 Roadmap & Planned Features
 
 **X Generators** is currently in active development, with new generators and improvements being added regularly. Planned additions for upcoming updates include:
