@@ -1,4 +1,4 @@
-# 📦 X Generators
+# ⚡ X Generators
 A vanilla-friendly **Minecraft** mod for **NeoForge** that adds a variety of industrial-style Forge Energy (FE) generators to power your machines and factories. Designed with clean, straightforward mechanics and a cohesive industrial look, it integrates smoothly into survival gameplay without unnecessary complexity.
 
 > ⚠️ **Early Development:** This mod is in active development — new generator types, tiers, and balance tweaks are planned for upcoming releases.
