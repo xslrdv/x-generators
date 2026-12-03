@@ -1,0 +1,12 @@
+{
+  "itemGroup.xgenerators": "X Generators",
+
+  "block.xgenerators.heat_generator": "Тепловий генератор",
+  "container.xgenerators.heat_generator": "Тепловий генератор",
+  "gui.xgenerators.heat_generator.temperature": "Температура",
+  "gui.xgenerators.heat_generator.empty": "Порожньо",
+  "gui.xgenerators.heat_generator.energy": "Енергія",
+  "tooltip.xgenerators.heat_generator": "Виробляє FE від сусідніх джерел тепла та рідини у внутрішньому баку.",
+  "tooltip.xgenerators.heat_generator.stored_energy": "Енергія: %s / %s FE",
+  "tooltip.xgenerators.heat_generator.stored_fluid": "%s: %s / %s mB"
+}
