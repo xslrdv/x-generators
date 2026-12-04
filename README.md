@@ -10,7 +10,7 @@ A vanilla-friendly **Minecraft** mod for **NeoForge** that adds a variety of ind
 - **Heat Generator**
   - Dual-mode thermal generator producing Forge Energy (FE) from both ambient heat and liquid lava.
   - **Passive Thermal Generation:** Absorbs heat from adjacent lava blocks (up to 6 sides), increasing internal temperature (**100 °C** per side) and generating **15 FE/t** per lava source passively without consuming fuel.
-  - **Internal Lava Burning:** Consumes stored lava (`1 mB/t`) from its **4,000 mB** internal tank to generate an additional **100 FE/t**.
+  - **Internal Lava Burning:** Consumes stored lava, 1 mB/t, from its **4,000 mB** internal tank to generate an additional **100 FE/t**.
   - **Built-in Item Charging & Tank Input:** Features an internal **20,000 FE** buffer, a fluid container input/output slot pair for draining lava buckets or tanks, and a dedicated charging slot for any FE-compatible item or battery.
   - **Smart Automation & Retention:** Supports pipe/hopper automation for fluid containers, fluid pipes, and energy cables, while retaining stored energy and lava when broken.
 
